@@ -1379,22 +1379,7 @@ func (c *Server) handleRequest(ctx context.Context, node Node, snode *serveNode,
 		done(nil)
 		r.Respond()
 		return nil
-
-		/*	case *FsyncdirRequest:
-				return ENOSYS
-
-			case *GetlkRequest, *SetlkRequest, *SetlkwRequest:
-				return ENOSYS
-
-			case *BmapRequest:
-				return ENOSYS
-
-			case *SetvolnameRequest, *GetxtimesRequest, *ExchangeRequest:
-				return ENOSYS
-		*/
 	}
-
-	panic("not reached")
 }
 
 func (c *Server) saveLookup(ctx context.Context, s *gofuse.LookupResponse, snode *serveNode, elem string, n2 Node) error {
